@@ -3,7 +3,7 @@
 **Track:** Data Analyst (Gen AI) · **Level:** Build  
 **Question:** Are Zippto's 00:00–04:00 orders making or losing money?
 
-This repo-ready project contains a reproducible cleaning and analysis pipeline, all 12 challenge answers, an interactive Streamlit dashboard, a one-page CFO memo, and a PDF/HTML report. The supplied v1.1 challenge bundle is included under `data/raw/`.
+This project contains a reproducible cleaning and analysis pipeline, all 12 challenge answers, an interactive Streamlit dashboard, a one-page CFO memo, and a PDF/HTML report. The public repository includes partitioned processed data for the dashboard. The supplied v1.1 challenge bundle is not redistributed; place the bundle at `data/raw/zippto_night_owl_v1.1.zip` to rerun the full pipeline.
 
 ## Main deliverables
 
@@ -51,8 +51,9 @@ Across the full launch window, night contribution is **₹-25.62 per delivered o
 ## Project contents
 
 ```text
-data/raw/        Original challenge dataset zip
-data/processed/  Clean delivered orders and assignment table
+data/raw/        Locally supplied challenge dataset zip (not included in the public repo)
+data/processed/  Assignment table and local pipeline output
+data/processed/dashboard_parts/  Gzip partitions loaded by the dashboard
 results/         Answers, city economics, experiment tables and quality audit
 report/          PDF, HTML, CFO memo and AI-judgment note
 src/             Reproducible analysis pipeline and dashboard
@@ -61,4 +62,4 @@ notebooks/       Jupyter walkthrough
 
 ## Publishing
 
-The project is prepared locally. To meet the challenge's public-link requirement, publish this folder as a public GitHub repository and deploy `src/dashboard_app.py` to Streamlit Community Cloud or an equivalent host. Then paste the public repo, dashboard and report URLs into the Round 2 submission form.
+The dashboard loads the public gzip partitions from `data/processed/dashboard_parts/`. The source challenge bundle stays local because it is supplied through the India AI Open brief.

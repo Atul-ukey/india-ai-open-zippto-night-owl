@@ -1,0 +1,3 @@
+check,treatment_mean,control_mean,standardized_difference
+Baseline delivered orders per assigned user,3.40757417764717,3.4141230504257964,-0.0021495406816817732
+Baseline GMV per assigned user (INR),1961.7794449710875,1972.910631996938,-0.006073994602974944

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.DS_Store
+data/raw/zippto_night_owl_v1.1.zip
+data/processed/clean_delivered_orders.csv.gz

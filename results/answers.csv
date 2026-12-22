@@ -1,0 +1,13 @@
+question,metric,answer,calculation
+1,Delivered orders after cleaning (all 16 weeks),"316,981",Q01: One row per order_id; keep status DELIVERED; exclude test orders; canonicalize city.
+2,Net GMV by city since launch,"Bengaluru ₹32,123,771.74; Mumbai ₹29,164,027.49; Gurugram ₹17,017,372.66; Hyderabad ₹16,815,852.52","Q02: Sum delivered GMV less linked refund amount, grouped by original delivered order city; descending rank."
+3,Night orders as a share of all delivered orders since launch,16.89%,Q03: Count orders created 00:00–03:59 IST divided by all cleaned delivered orders since 2026-09-28.
+4,AOV (GMV) for night / day since launch,Night ₹475.08; day ₹575.30,"Q04: Mean gross GMV on cleaned delivered orders, split by local order-creation hour; refunds do not change AOV."
+5,On-time rate for night / day since launch,Night 80.31%; day 66.58%,Q05: Delivered minutes <= promised minutes on cleaned delivered orders.
+6,Contribution margin per order: night / day,Night ₹-25.62; day ₹94.88,"Q06: Net revenue = 22% × (GMV − discount + linked negative refunds) + delivery fee; subtract rider and ₹7 packaging. For night, subtract ₹2,300 × every enabled store-night since launch (including zero-order store-nights), then divide by night orders."
+7,City with most negative night margin per order,Hyderabad (₹-56.49/order),"Q07: City-level night contribution includes every night-enabled store-night, including zero-order nights."
+8,Night repeat rate,85.72%,"Q08: Among customers with >=1 cleaned delivered night order since launch, share with >=2."
+9,Refund rate for night / day,Night 2.72%; day 1.81%,Q09: Linked refund amount / original delivered GMV; attributed to original order city and IST time band.
+10,Duplicate order rows removed,"3,702","Q10: Extra rows beyond one per order_id, deduplicated before status filtering; by status: {'CANCELLED': 102, 'DELIVERED': 3477, 'REFUNDED': 123}. -R refund events retain their own IDs."
+11,Raw rows timestamped in UTC,"102,224","Q11: Count raw created_at values ending in Z, before deduplication and test filtering."
+12,Night orders per assigned user: free delivery / control,Free delivery 0.7467; control 0.6501; lift +14.85%,"Q12: Intention-to-treat denominator includes every assigned customer, including zero-night-order users; lift = treatment/control - 1."
