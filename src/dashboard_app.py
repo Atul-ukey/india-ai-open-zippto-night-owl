@@ -264,4 +264,4 @@ with st.expander("Definitions and assumptions"):
         - **Experiment:** intention-to-treat; all assigned users stay in the denominator, including zero-order users.
         """
     )
-st.caption("Source: supplied Zippto Night Owl v1.1 challenge bundle. Deadline shown in the brief: 27 Dec 2026, 11:59 PM IST.")
+st.caption("Source: supplied Zippto Night Owl v1.1 challenge bundle.")
