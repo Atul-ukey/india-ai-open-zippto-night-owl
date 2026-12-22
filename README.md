@@ -60,6 +60,10 @@ src/             Reproducible analysis pipeline and dashboard
 notebooks/       Jupyter walkthrough
 ```
 
-## Publishing
+## Live links
+
+- [Interactive dashboard](https://zippto-night-owl-atul-ukey.streamlit.app/)
+- [Analysis report](https://github.com/Atul-ukey/india-ai-open-zippto-night-owl/blob/main/report/analysis_report.pdf)
+- [CFO memo](https://github.com/Atul-ukey/india-ai-open-zippto-night-owl/blob/main/report/cfo_memo.pdf)
 
 The dashboard loads the public gzip partitions from `data/processed/dashboard_parts/`. The source challenge bundle stays local because it is supplied through the India AI Open brief.
