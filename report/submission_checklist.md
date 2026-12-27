@@ -9,6 +9,6 @@
 - [x] CFO memo is prepared.
 - [x] AI judgment note states where AI helped, how calculations were checked and one corrected error.
 - [x] Repository contents and report are prepared locally.
-- [ ] Publish the project as a public GitHub repository.
-- [ ] Deploy the dashboard to a public host.
+- [x] Publish the project as a public GitHub repository.
+- [x] Deploy the dashboard to a public host.
 - [ ] Submit public repo, dashboard and report links in the Round 2 form.
