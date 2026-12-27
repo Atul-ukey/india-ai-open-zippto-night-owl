@@ -8,6 +8,7 @@ This project contains a reproducible cleaning and analysis pipeline, all 12 chal
 ## Main deliverables
 
 - `report/analysis_report.pdf` — polished analysis report and appendix with all 12 answers.
+- `report/submission_report.pdf` — one-page CFO memo followed by the analysis report and all 12 answers.
 - `report/cfo_memo.pdf` — standalone one-page decision memo.
 - `report/analysis_report.html` — browser-readable report.
 - `report/cfo_memo.md` — one-page decision memo.
@@ -30,7 +31,7 @@ python src\build_project.py
 streamlit run src\dashboard_app.py
 ```
 
-The dashboard opens locally in a browser. The generated data and reports are reproducible from the included challenge zip.
+The dashboard opens locally in a browser. To rebuild the reports, add the challenge zip supplied with your brief at `data/raw/zippto_night_owl_v1.1.zip`; the public dashboard uses the processed partitions in this repository.
 
 For the SQL pack, install DuckDB separately if needed, run it from the project root, and extract the raw challenge zip to `data/raw/unpacked/` for Q10 and Q11.
 
@@ -63,6 +64,7 @@ notebooks/       Jupyter walkthrough
 ## Live links
 
 - [Interactive dashboard](https://zippto-night-owl-atul-ukey.streamlit.app/)
+- [Submission report](https://github.com/Atul-ukey/india-ai-open-zippto-night-owl/blob/main/report/submission_report.pdf)
 - [Analysis report](https://github.com/Atul-ukey/india-ai-open-zippto-night-owl/blob/main/report/analysis_report.pdf)
 - [CFO memo](https://github.com/Atul-ukey/india-ai-open-zippto-night-owl/blob/main/report/cfo_memo.pdf)
 

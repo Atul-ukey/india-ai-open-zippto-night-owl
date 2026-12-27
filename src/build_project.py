@@ -12,6 +12,7 @@ from typing import Any
 
 import numpy as np
 import pandas as pd
+from pypdf import PdfWriter
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER, TA_LEFT
 from reportlab.lib.pagesizes import letter
@@ -929,6 +930,11 @@ def write_outputs(analysis: Analysis, root: Path = ROOT) -> None:
     (report / "analysis_report.html").write_text(_report_html(analysis), encoding="utf-8")
     _create_pdf(analysis, report / "analysis_report.pdf")
     _create_cfo_memo_pdf(analysis, report / "cfo_memo.pdf")
+    submission = PdfWriter()
+    submission.append(report / "cfo_memo.pdf")
+    submission.append(report / "analysis_report.pdf")
+    with (report / "submission_report.pdf").open("wb") as fh:
+        submission.write(fh)
 
 
 def run(root: Path = ROOT) -> Analysis:
